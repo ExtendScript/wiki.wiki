@@ -45,6 +45,7 @@
 
 - [[Render And System Call]]  
 - [[SourceText]]  
+- [[SourceText to Keyframes from Array]]  
 - [[System Call]]  
 
 ###[[Illustrator]]  
