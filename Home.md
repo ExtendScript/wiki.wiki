@@ -1,7 +1,11 @@
 Welcome to the extendscript.wiki!
 =================
 
-###License  
+## TOC
+
+[[_TOC_]]
+
+### License  
 
 If not further noticed all examples are unlicensed:  
 
