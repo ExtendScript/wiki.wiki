@@ -1,10 +1,6 @@
 Welcome to the extendscript.wiki!
 =================
 
-## TOC
-
-<<GlobalTOC("All pages")>>
-
 ### License  
 
 If not further noticed all examples are unlicensed:  
