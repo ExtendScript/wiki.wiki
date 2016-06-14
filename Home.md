@@ -3,7 +3,7 @@ Welcome to the extendscript.wiki!
 
 ## TOC
 
-[[_TOC_]]
+<<GlobalTOC("All pages")>>
 
 ### License  
 
