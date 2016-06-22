@@ -56,7 +56,8 @@
 
 - [[app]]  
 - [[Colorbrewer]]  
-- [[Colors And Swatches]]  
+- [[ColorGroups]]  
+- [[Colors And Swatches]] 
 - [[Delay And View]]  
 - [[Dialogs]]  
 - [[Documents]]  
