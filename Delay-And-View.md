@@ -51,6 +51,7 @@
     //found here http://www.wer-weiss-was.de/theme157/article1143593.html
     
     function delay(prmSec){
+    // You could just use the built-in $.sleep() function.
     prmSec *= 1000;
     var eDate = null;
     var eMsec = 0;
