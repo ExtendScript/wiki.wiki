@@ -16,8 +16,22 @@ Two. You can place a file with the extension "**.js**" or ".**jsx**" in the [Scr
 tbd  
 
 ### From within [[Photoshop]]
+To install script into Photoshop, you need to copy your script file into following directory:
 
-tbd  
+_[Your Adobe Photoshop App path on your OS]/**Presets/Scripts**_
+
+For example [Windows]:
+
+_c:\Program Files\Adobe\Adobe Photoshop CS6 (64 Bit)\Presets\Scripts\_
+
+_c:\Program Files\Adobe\Adobe Photoshop CC 2014\Presets\Scripts\_
+
+Basically, ther is 4 ways to run scripts in Photoshop:
+
+1. **Drag and Drop** script file in Photoshop window.
+1. Via menu command **File>Scripts>Browse...** then navigate to script file.
+1. Via menu command **File>Scripts>[Your script name]**, after you installed it (do not forget to restart Photoshop).
+1. From **ExtendScript Toolkit** see this [[instructions|How-To-Install-And-Run-Scripts#from-the-estk]].
 
 ### From within [[Illustrator]]
 
