@@ -52,3 +52,14 @@ __Now the second file called includehere.jsx__
     // the variable data is in the included file
     alert ("This is the included data:\n" + data.toSource());
 ```
+__The same thing, only with $.evalFile:__
+
+```js
+    //$.fileName full path to the script file that is currently executed
+    var scriptPath = (new File($.fileName)).path
+    $.evalFile(scriptPath + '/includeme.jsx');
+    
+    // the variable data is in the included file
+    alert ("This is the included data:\n" + data.toSource());
+```
+  
