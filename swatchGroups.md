@@ -1,6 +1,7 @@
 This snippet shows how to remove empty Swatch Groups, as they are notated in CC documentation:
 
-`var doc = app.activeDocument; // get the doc
+``` js
+var doc = app.activeDocument; // get the doc
 
 // loop all groups and remove the empty ones
 for (var i = doc.swatchGroups.length - 1; i >= 0; i--) {
@@ -11,4 +12,5 @@ for (var i = doc.swatchGroups.length - 1; i >= 0; i--) {
   } else {
     //$.writeln(doc.swatchGroups[i].name + ' group is not empty'); //Enable this line for testing only
   }
-}`
+}
+```
