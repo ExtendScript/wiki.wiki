@@ -1,4 +1,4 @@
-This snippet shows how to remove empty Swatch Groups, as they are notated in CC documentation:
+This snippet shows how to remove empty Swatch Groups, as they are notated in Illustrator CC documentation:
 
 ``` js
 var doc = app.activeDocument; // get the doc
@@ -14,3 +14,5 @@ for (var i = doc.swatchGroups.length - 1; i >= 0; i--) {
   }
 }
 ```
+
+Script modified from: https://github.com/ExtendScript/wiki/wiki/ColorGroups
