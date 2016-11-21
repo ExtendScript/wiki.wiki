@@ -1,6 +1,6 @@
-This script shows how to rotate things around a center pointer
-We push and pop the matrix to the center so we can rotate
-around that point. in Basil a rotation is always around the 0,0 coordiante.  
+This script shows how to rotate things around a centre pointer
+We push and pop the matrix to the centre so we can rotate
+around that point. in Basil a rotation is always around the 0,0 coordinate.  
 
 ```js
 #includepath "~/Documents/;%USERPROFILE%Documents";
