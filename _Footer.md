@@ -1,5 +1,5 @@
-This wiki is maintained by:  
-[fabiantheblind](http://fabiantheblind.github.com)  
+This wiki is mostly maintained by:  
+[fabianmoronzirfas](https://github.com/fabianmoronzirfas)  
 
 ####Collaborators  
 
@@ -11,8 +11,11 @@ Thanks to:
 - [jsp](https://github.com/jsp) for fixing lots of typos.  
 - [ltfschoen](https://github.com/ltfschoen) for fixing typos.  
 - [wridgers](https://github.com/wridgers) for adding more links.  
+- [EugenTepin](https://github.com/EugenTepin) for several improvements.  
+- [vamitul](https://github.com/vamitul) for improvements.  
+- [abandonedbywolves](https://github.com/abandonedbywolves) for adding an example.  
 
-Thanks to the students from the seminar for asking all those questions and making me start this wiki.    
+Thanks to the students from my seminars for asking all those questions and making me start this wiki.    
 
 - [adinaradke](https://github.com/adinaradke)  
 - [AnitaMei](https://github.com/AnitaMei)  
