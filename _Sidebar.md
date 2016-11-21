@@ -54,6 +54,7 @@
 ###[[Illustrator]]  
 
 - [[Hide Items]]  
+- [[SwatchGroups]]  
 
 ###[[InDesign]]  
 
