@@ -96,6 +96,7 @@
 - [[Simple Find And Change Text]]  
 - [[Spiro]]  
 - [[Styles]]  
+- [[Table Cells]]  
 - [[Text Analysis ID FC]]  
 - [[Text Analysis]]  
 - [[Text Find Locations]]  
