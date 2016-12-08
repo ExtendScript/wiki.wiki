@@ -19,7 +19,19 @@ if(sel.hasOwnProperty('tables') === false) {
 var table = sel.tables[0]; // get the selected table
 
 // great we made it here - so there must be a table in the selection
-// loop all the cells in that first table in the selction
+// loop all the cells in that first table in the selection
+// 
+// !Hint: 
+// If you want to speed up things.
+// - Remove the else block within the loop
+// - comment in the next line:
+// 
+// table.cells.everyItem().appliedCellStyle = 'bah';
+// 
+// This will apply a style to every cell 
+// and afterwards it will overwrite only the ones with content
+// in the following loop
+// 
 for(var i = 0; i < table.cells.length; i++) {
   // check if the content is an empty string
   if (table.cells[i].contents === '') {
