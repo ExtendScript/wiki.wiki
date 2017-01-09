@@ -46,9 +46,10 @@
 
 ###[[AfterEffects]]  
 
+- [[Layer Duration Change]]  
 - [[Render And System Call]]  
-- [[SourceText]]  
 - [[SourceText to Keyframes from Array]]  
+- [[SourceText]]  
 - [[System Call]]  
 
 ###[[Illustrator]]  
