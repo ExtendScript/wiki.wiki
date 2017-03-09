@@ -80,6 +80,7 @@
 - [[Includes]]  
 - [[InsertionPoints]]  
 - [[Layers]]  
+- [[Locked PageItems]]  
 - [[Line Feeds And Carrige Returns]] 
 - [[loops vs everyItem]] 
 - [[Masterspreads]]  
