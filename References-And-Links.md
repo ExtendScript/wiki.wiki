@@ -11,7 +11,7 @@ These are some references to get you started. There are more but this is already
 - [Adobe ExtendScript API Documentation](https://github.com/grefel/extendscriptApiDoc) similar to 
 - [Yearbook ID API docs](http://yearbook.github.io/esdocs/), built with more html5 goodness by Yearbook.  
 - [Jongware IDJS Help](http://www.jongware.com/idjshelp.html) by "the" Jongware. He hacked the ESTK and extracted all info as a neat .chm package.  
-- [indesignjs.de](http://www.indesignjs.de/extendscriptAPI/indesign10/) While this is specifically for InDesign, much of the reference if useful for general functionality like `File` and `Folder`
+- [indesignjs.de](http://www.indesignjs.de/extendscriptAPI/indesign12/) While this is specifically for InDesign, much of the reference if useful for general functionality like `File` and `Folder`
 
 
 
