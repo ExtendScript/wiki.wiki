@@ -8,6 +8,7 @@ These are some references to get you started. There are more but this is already
 
 ### ExtendScript Docs  
 
+- [Adobe Scripting Center](https://www.adobe.com/devnet/scripting.html) is contains links to Adobe's main (PDF) documentation for ExtendScript and other scripting tools.
 - [Adobe ExtendScript API Documentation](https://github.com/grefel/extendscriptApiDoc) similar to 
 - [Yearbook ID API docs](http://yearbook.github.io/esdocs/), built with more html5 goodness by Yearbook.  
 - [Jongware IDJS Help](http://www.jongware.com/idjshelp.html) by "the" Jongware. He hacked the ESTK and extracted all info as a neat .chm package.  
