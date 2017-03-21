@@ -1,7 +1,5 @@
-###documents  
+### Documents  
 Everything happens in `documents` it is something like the base container. You can access the document in different ways. Like so:  
-
-
 
 ```js
     /**
