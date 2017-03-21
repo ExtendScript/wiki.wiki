@@ -1,4 +1,4 @@
-###textFrames  
+### textFrames  
 
 
 `textFrames` are the thing you will make extensive use of. So inspect them and their properties carefully. The script below loads the content of the selected file into a text frame. It also builds a document with a different size than the preset.
@@ -36,7 +36,7 @@
 ```
 
 
-###paragraphs, lines, words and characters  
+### paragraphs, lines, words and characters  
 
 
 
@@ -86,7 +86,7 @@
 
 
 
-###Story  
+### Story  
 A story holds text from connected textFrames. That means that a story can have several text frames it is in. You can also manipulate the:  
 - paragraphs  
 - lines  
@@ -168,7 +168,7 @@ Like in a textFrame. But that applies to all the content of all textFrames in th
     }
 ```
 
-###Overflow  
+### Overflow  
 How to detect overflow on text frames?  
 ![](images/overflow.png)
 
