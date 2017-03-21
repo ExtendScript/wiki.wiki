@@ -1,5 +1,5 @@
 Variables should have meaningful names as in the examples below ;)
-####Variables  
+### Variables  
 
 `var a = "Hello World!";//Strings`  
 
@@ -7,7 +7,7 @@ Variables should have meaningful names as in the examples below ;)
 
 `var c = true;//Boolean`  
 
-####Operations  
+### Operations  
 
 ```js
     /*
