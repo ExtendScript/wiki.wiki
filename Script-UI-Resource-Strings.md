@@ -47,7 +47,8 @@ w.show();
 $.writeln(w.g.btnone.bounds);
 $.writeln(w.g.btntwo.bounds);
 ```
-####<div id="undefinedBounds">bounds undefined</div>
+### bounds undefined
+
 As you see in the first example the buttons get the rectangular look when you define the bounds. If you don't do that you end up with the basic rounded button you know from most of the user interfaces. The size of the buttons then depends on the length of the `text` value
 ![](images/buttons_02.png)  
 ```js
@@ -76,7 +77,8 @@ As you see in the first example the buttons get the rectangular look when you de
 So why bother setting sizes anyway?
 As I said. The size depends on the length of the text value.
 The safest and shortest way seems to be the `preferredSize`.
-####<div id="preferredSize">preferredSize</div>
+### preferredSize
+
 The `preferredSize` is defined in a `Dimension` object with 2 values `[width,height]`
 
 ```js
@@ -104,7 +106,6 @@ The `preferredSize` is defined in a `Dimension` object with 2 values `[width,hei
 	$.writeln(w.g.btnone.bounds);
 	$.writeln(w.g.btntwo.bounds);
 ```
-
 
 In the next example the size of the checkbox and the size of a slider get set with `preferredSize`.
 The size of the space the slider takes get set, but the checkbox doesn't stretch out the text to fill the gaps.
