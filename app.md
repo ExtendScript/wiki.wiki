@@ -35,7 +35,7 @@ Or you could use the selection like this.
 
 ```js
     /*
-      You can adress a target application like this
+      You can address a target application like this
     */
     #target indesign
     alert(app.colorSettings.properties.toSource());
