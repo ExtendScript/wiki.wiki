@@ -2,7 +2,7 @@
 
 There are two ways of running scripts  
 
-### From the [[ESTK]]  
+### From the [[ESTK|ExtendScript Toolkit]]  
 One. You can use the [ExtendScript Toolkit](http://www.adobe.com/devnet/scripting.html) to write and run scripts. Just write your code and select the target application from the dropdown menu on the upper left corner of the script window. Than hit the run ▶ button or press **[cmd+r]**. Your computer will switch to the target application and try to run the script.  
 ![](images/estkselapp.png)
 
