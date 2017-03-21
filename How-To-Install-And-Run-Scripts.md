@@ -11,7 +11,7 @@ One. You can use the [ExtendScript Toolkit](http://www.adobe.com/devnet/scriptin
 Two. You can place a file with the extension "**.js**" or ".**jsx**" in the [Scripts Panel](http://help.adobe.com/en_US/indesign/cs/using/WS0836C26E-79F9-4c8f-8150-C36260164A87a.html#WSDCB06999-2544-48c9-B348-888301FC6BA0a) folder. There are 2 different "Scripts Panel" folder. One in *Applications/Adobe InDesign[VERSION]/Scripts/Script Panel/* and one under *Users/[username]/Library/Preferences/Adobe InDesign/[version]/[language]/Scripts/Scripts Panel*. The one within the Application folder makes scripts accessible for all users. Access the "Scripts Panel" via *Window > Utilities > Scripts*.  
 ![](images/scriptspanel.png)
 
-### From within [[After Effects]]
+### From within [[After Effects|AfterEffects]]
 
 tbd  
 
