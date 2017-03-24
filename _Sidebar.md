@@ -47,7 +47,8 @@
 ### [[AfterEffects]]  
 
 - [[Layer Duration Change]]  
-- [[Render And System Call]]  
+- [[Render And System Call]] 
+- [[Rename Layers]]   
 - [[SourceText to Keyframes from Array]]  
 - [[SourceText]]  
 - [[System Call]]  
