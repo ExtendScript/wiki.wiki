@@ -14,6 +14,8 @@ Thanks to:
 - [EugenTepin](https://github.com/EugenTepin) for several improvements.  
 - [vamitul](https://github.com/vamitul) for improvements.  
 - [abandonedbywolves](https://github.com/abandonedbywolves) for adding an example.  
+- Travis Weston
+- Andy Dayton
 
 Thanks to the students from my seminars for asking all those questions and making me start this wiki.    
 
