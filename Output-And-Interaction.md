@@ -1,5 +1,5 @@
 
-####Output  
+### Output  
 
 ```js
     /*
@@ -10,7 +10,7 @@
     alert(bool);  
 ```
 
-####Output to console  
+### Output to console  
 
 ```js
     /*
@@ -22,7 +22,7 @@
 ```
 
 
-####Interaction  
+### Interaction  
 
 ```js
     /*

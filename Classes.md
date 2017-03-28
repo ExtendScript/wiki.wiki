@@ -1,6 +1,6 @@
 Here is an Example of a [Debugger Class](https://gist.github.com/4278820)  
   
-Achtung! Classes work in Javascript but the File object used is a Extendscript thing that does not work Javascript.  
+Achtung! Classes work in JavaScript but the File object used is an ExtendScript thing that does not work in JavaScript.  
 ```js
     /**
      * This is a debugger class for creating files with infos about stuff
@@ -90,7 +90,7 @@ Achtung! Classes work in Javascript but the File object used is a Extendscript t
     }
 ```
 
-##Usage:  
+## Usage:  
 
 ```js
     #include 'Debugger.jsx';// include the file. needs to be next to this script

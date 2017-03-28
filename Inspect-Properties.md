@@ -1,5 +1,4 @@
-Properties
-
+## Properties
 
 ```js
     /*
@@ -24,8 +23,8 @@ use `$.writeln()`
 
 `$.writeln("Hello World");// use this in ESTK`  
 
+### Properties
 
-###Properties
 Every object has lots of and different `properties`. You can look for them in the references mentioned in the first session. Also you can inspect them directly with the [Example script inspectProperties.jsx](https://github.com/fabiantheblind/auto-typo-adbe-id/blob/master/fabiantheblind/inspectProperties.jsx).  
 
 
