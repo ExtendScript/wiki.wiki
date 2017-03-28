@@ -92,6 +92,7 @@
 - [[Placeholder Text]]  
 - [[Rectangles Ovals Polygons]]  
 - [[RulerOrigin]]  
+- [[Scripting Labels]]
 - [[Select words at insertionPoint]]
 - [[Simple Find And Change Grep with FC Query]]
 - [[Simple Find And Change Grep]]  
