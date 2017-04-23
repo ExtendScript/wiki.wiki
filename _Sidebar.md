@@ -55,6 +55,7 @@
 
 ### [[Illustrator]]  
 
+- [[Artboards]]  
 - [[Hide Items]]  
 - [[SwatchGroups]]  
 
