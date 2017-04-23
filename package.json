@@ -1,0 +1,31 @@
+{
+  "name": "extendscript.wiki",
+  "version": "1.0.0",
+  "description": "a wiki about extendscript using gollum",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/extendscript/wiki.wiki.git"
+  },
+  "keywords": [
+    "wiki",
+    "extendscript"
+  ],
+  "author": "Fabian 'fabiantheblind' Morón Zirfas <fabian.moron.zirfas@gmail.com> (http://fabianmoronzirfas.me)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/extendscript/wiki.wiki/issues"
+  },
+  "homepage": "https://github.com/extendscript/wiki.wiki#readme",
+  "devDependencies": {
+    "cz-conventional-changelog": "^2.0.0"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  }
+}
