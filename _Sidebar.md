@@ -24,6 +24,7 @@
 
 - [[Bridge Talk]]  
 - [[Create And Read Files]]  
+- [[Executing Shell Commands]]
 - [[ExtendScript Toolkit]]  
 - [[File]]  
 - [[Folder]]  
@@ -70,7 +71,6 @@
 - [[Documents]]  
 - [[Duplicate And Transform]]  
 - [[Event AfterSave]]  
-- [[Executing Shell Commands]]
 - [[Export IDML]]
 - [[ExtendScript in InDesign Scripting DOM]]  
 - [[Fonts]]  
