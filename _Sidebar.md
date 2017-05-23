@@ -70,6 +70,7 @@
 - [[Documents]]  
 - [[Duplicate And Transform]]  
 - [[Event AfterSave]]  
+- [[Executing Shell Commands]]
 - [[Export IDML]]
 - [[ExtendScript in InDesign Scripting DOM]]  
 - [[Fonts]]  
