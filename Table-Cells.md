@@ -1,5 +1,3 @@
-Table-Cells
-
 This little script shows how to apply a conditional formatting to table cells. If the cell has content it will use one `CellStyle` if not another. Written for this [http://graphicdesign.stackexchange.com](http://graphicdesign.stackexchange.com/questions/81301/automatically-apply-table-cell-style-based-on-whether-the-cell-is-empty-or-has-c/81318#81318) question: "Automatically apply table cell style based on whether the cell is empty or has content"
 
 ```javascript
@@ -46,4 +44,19 @@ for(var i = 0; i < table.cells.length; i++) {
   }
 }
 // we are done
+```
+
+
+---
+
+This Snippet edits the `contents` of each cell in a selected table. It assumes you have a document with a table in it and some cells with content. The table needs to be selected.  
+
+```js
+var table = app.activeDocument.selection[0];
+for(var i = 0; i < table.cells.length;i++){
+  var cell = table.cells[i];
+  $.writeln(cell.contents);
+  cell.contents = cell.contents.toLowerCase();
+  $.writeln(cell.contents);
+}
 ```
