@@ -20,6 +20,8 @@
 - [[Variables And Operations]]  
 - [Extended JavaScript Guide](https://github.com/airbnb/javascript#readme)  
 
+### [[CEP]]
+
 ### [[ExtendScript]]  
 
 - [[Bridge Talk]]  
