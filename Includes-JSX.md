@@ -52,6 +52,24 @@ __Now the second file called includehere.jsx__
     // the variable data is in the included file
     alert ("This is the included data:\n" + data.toSource());
 ```
+
+Extendscript allows to use the `// @` instead of `#` for including files. Which is better if you use linters and other build tools.
+
+Instead of 
+```js
+#include "./relative/path/to/file.jsx"
+#include "/absolute/path/to/file.jsx"
+```
+
+It would be
+
+```js
+// @include "./relative/path/to/file.jsx"
+// @include "/absolute/path/to/file.jsx"
+```
+
+---
+
 __The same thing, only with $.evalFile:__
 
 ```js
