@@ -3,7 +3,6 @@ An After Effects scripts panel that toggles shy states on layers
 ```js
 /**
  * An After Effects scripts panel that toggles shy states on layers
- * LICENSE MIT
  * 
  * 
  */
