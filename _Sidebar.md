@@ -49,7 +49,7 @@
 
 ### [[AfterEffects]]  
 
-- [[Isoloate Layers With Using the Shy Setting]]
+- [[Isoloate Layers With the Shy Setting]]
 - [[Layer Duration Change]]  
 - [[Render And System Call]] 
 - [[Rename Layers]]   
