@@ -1,4 +1,4 @@
-###Styles  
+### Styles  
 
 Create styles with HTML tag names from an object. The object matches the InDesign DOM. So you can pass them to the `paragraphStyles.add()` method directly.  
 
