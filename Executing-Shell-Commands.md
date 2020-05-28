@@ -1,4 +1,4 @@
-Unfortunatly Illustrator has not the nice functions like InDesigns `app.doScript` or After Effects `system.callSystem`.  
+Unfortunately Illustrator does not have nice functions like InDesigns `app.doScript` or After Effects `system.callSystem`.  
 
 One way to execute a command on macOS would be creating a term file.  
 
