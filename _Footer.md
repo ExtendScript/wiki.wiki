@@ -1,5 +1,5 @@
 This wiki is mostly maintained by:  
-[fabianmoronzirfas](https://github.com/fabianmoronzirfas)  
+[ff6347](https://github.com/ff6347)  
 
 #### Collaborators  
 
