@@ -3,7 +3,7 @@ This example shows how to add an `Event Listener` to the AfterSave event. You ne
     #targetengine "session"
     // we need a targetegine to make this work
     var doc = app.activeDocument; // get the current doc
-    
+
     // now to the event listener
     app.addEventListener('afterSave', function(theEvent) {
       $.writeln('saving'); // just to see whats going on

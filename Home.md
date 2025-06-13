@@ -1,9 +1,8 @@
-Welcome to the extendscript.wiki!
-=================
+# Welcome to the extendscript.wiki!
 
-### License  
+### License
 
-If not further noticed all examples are unlicensed:  
+If not further noticed all examples are unlicensed:
 
 This is free and unencumbered software released into the public domain.
 

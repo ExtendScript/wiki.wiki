@@ -1,32 +1,30 @@
-This script creates a new artboards next to the default one.  
+This script creates a new artboards next to the default one.
 
-The `app.documents[0].add()` method takes an `artboardRect` as argument. It is a bounding box from the upper left corner to the lower right. It might be useful to change the coordinate system (`document.rulerOrigin`) of Illustrator before creating the artboard.  
-
+The `app.documents[0].add()` method takes an `artboardRect` as argument. It is a bounding box from the upper left corner to the lower right. It might be useful to change the coordinate system (`document.rulerOrigin`) of Illustrator before creating the artboard.
 
 ```js
 /* global app, $ */
 function addArtboard() {
-  var doc = app.documents.add(); // create a doc with defaults
-  var firstArtBoard = doc.artboards[0]; // get the default artboard
-    // inspect its properties
-  for(var prop in firstArtBoard) {
-    // exclude prototypes
-    if(firstArtBoard.hasOwnProperty(prop)) {
-      $.writeln(prop);
-    }
-  }
-  // there is a artboardRect property
-  // take a look at the values
-  $.writeln(firstArtBoard.artboardRect);
-  // create a artboard with the same size and an
-  // offset of 5 points to the right of the first one
-  var x1 = firstArtBoard.artboardRect[2] + 10;
-  var y1 = firstArtBoard.artboardRect[1];
-  var x2 = x1 + firstArtBoard.artboardRect[2];
-  var y2 = firstArtBoard.artboardRect[3];
-  doc.artboards.add([x1, y1, x2, y2]);
+	var doc = app.documents.add(); // create a doc with defaults
+	var firstArtBoard = doc.artboards[0]; // get the default artboard
+	// inspect its properties
+	for (var prop in firstArtBoard) {
+		// exclude prototypes
+		if (firstArtBoard.hasOwnProperty(prop)) {
+			$.writeln(prop);
+		}
+	}
+	// there is a artboardRect property
+	// take a look at the values
+	$.writeln(firstArtBoard.artboardRect);
+	// create a artboard with the same size and an
+	// offset of 5 points to the right of the first one
+	var x1 = firstArtBoard.artboardRect[2] + 10;
+	var y1 = firstArtBoard.artboardRect[1];
+	var x2 = x1 + firstArtBoard.artboardRect[2];
+	var y2 = firstArtBoard.artboardRect[3];
+	doc.artboards.add([x1, y1, x2, y2]);
 }
 
 addArtboard();
-
 ```

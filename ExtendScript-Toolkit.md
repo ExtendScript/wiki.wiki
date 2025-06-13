@@ -1,4 +1,5 @@
-### From the Command Line 
+### From the Command Line
+
 You can run the ESTK on OSX from the command like this:
 
     /Applications/Adobe\ ExtendScript\ Toolkit\ CC/ExtendScript\ Toolkit.app/Contents/MacOS/ExtendScript\ Toolkit -run test.jsx
@@ -7,7 +8,7 @@ On Windows it should be:
 
     "\path\to\ExtendScript Toolkit.exe" -run test.jsx
 
-content of test.jsx:  
+content of test.jsx:
 
     //@target indesign
     alert(app.name);

@@ -1,11 +1,11 @@
 This script shows how to rotate things around a centre pointer
 We push and pop the matrix to the centre so we can rotate
-around that point. in Basil a rotation is always around the 0,0 coordinate.  
+around that point. in Basil a rotation is always around the 0,0 coordinate.
 
 ```js
 #includepath "~/Documents/;%USERPROFILE%Documents";
 #include "basiljs/bundle/basil.js";
-// rotate an object in basil.js  
+// rotate an object in basil.js
 function draw() {
   // code goes here -----------
   var doc = b.doc(); // set some preferneces of the document
