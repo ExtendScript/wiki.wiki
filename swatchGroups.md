@@ -1,6 +1,6 @@
 This snippet shows how to remove empty Swatch Groups, as they are notated in Illustrator CC documentation:
 
-``` js
+```js
 var doc = app.activeDocument; // get the doc
 
 // loop all groups and remove the empty ones

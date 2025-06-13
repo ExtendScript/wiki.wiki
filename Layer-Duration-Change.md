@@ -4,31 +4,12 @@ The thing is not that easy. Layers like solids don't have a duration you can set
 
 
 ```js
-function main() {
-// do some checking if we have a comp and a layer selected
-  var curComp = app.project.activeItem;
-  if (!curComp || !(curComp instanceof CompItem)) {
-    // alert and end the script
-    alert('please select a composition and at least a layer');
-    return;
-  }
-  var durationValue = 1; // the desired value in seconds
-  var selectedLayer = curComp.selectedLayers[0];
-
-// if the layer has source layers it is a comp
-// so we change its source duration
-// else
-// we have layers like solids or lights. They have no source and no layers in them
-// so we change their outPoint
-
-  if (selectedLayer.source.numLayers !== null) {
-    $.writeln('we have a comp');
-    selectedLayer.source.duration = durationValue;
-  } else {
-    $.writeln('we have a layer');
-    selectedLayer.outPoint = selectedLayer.inPoint + durationValue;
-  }
+var comp = app.project.activeItem;
+if (comp && comp instanceof CompItem) {
+	var layer = comp.selectedLayers[0];
+	if (layer) {
+		layer.outPoint = comp.time + 2;
+	}
 }
-main();
 ```
 

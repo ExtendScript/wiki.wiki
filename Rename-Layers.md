@@ -1,4 +1,3 @@
-```js
 /**
  * rename all selected layers with a prompt
  *
@@ -28,4 +27,9 @@ function main() {
   app.endUndoGroup();
 }
 main(); // call the function
-```
+
+var doc = app.activeDocument;
+for (var i = 0; i < doc.layers.length; i++) {
+	var layer = doc.layers[i];
+	layer.name = "Layer_" + i;
+}

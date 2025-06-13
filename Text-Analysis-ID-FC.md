@@ -74,7 +74,7 @@ This is Text Analysis with the InDesign build in Find And Change Options.
       for(var i = 0; i < tf.words.length;i++){
           var a_single_word = tf.words[i].contents; // get the word for better handling
     
-          app.findTextPreferences.findWhat = a_single_word; // fill in the serach term
+          app.findTextPreferences.findWhat = a_single_word; // fill in the search term
           app.changeTextPreferences.changeTo = "";//after we counted the words we remove them
     
           var result = doc.findText(); // now execute the FC

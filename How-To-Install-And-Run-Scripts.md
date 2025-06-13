@@ -29,9 +29,9 @@ _c:\Program Files\Adobe\Adobe Photoshop CC 2014\Presets\Scripts\_
 Basically, ther is 4 ways to run scripts in Photoshop:
 
 1. **Drag and Drop** script file in Photoshop window.
-1. Via menu command **File>Scripts>Browse...** then navigate to script file.
-1. Via menu command **File>Scripts>[Your script name]**, after you installed it (do not forget to restart Photoshop).
-1. From **ExtendScript Toolkit** see this [[instructions|How-To-Install-And-Run-Scripts#from-the-estk]].
+2. Via menu command **File>Scripts>Browse...** then navigate to script file.
+3. Via menu command **File>Scripts>[Your script name]**, after you installed it (do not forget to restart Photoshop).
+4. From **ExtendScript Toolkit** see this [[instructions|How-To-Install-And-Run-Scripts#from-the-estk]].
 
 ### From within [[Illustrator]]
 

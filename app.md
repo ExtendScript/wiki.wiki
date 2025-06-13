@@ -1,15 +1,10 @@
 The `app` is the base of everything. below that you can only call something like a root level. The "scripting engine" `alert($.locale)`. Don't worry about that. You can use this to get output in the ESTK like this: 
 
-
-  
 ```js
     $.writeln("Hello World")
 ```
 
-  
 But this is only for debugging. So the app holds documents, fonts, selection and things like this.
-
-
 
 ```js  
     /**
@@ -18,11 +13,7 @@ But this is only for debugging. So the app holds documents, fonts, selection and
     alert(app.name + " v" + app.version);  
 ```
 
-
-
 Or you could use the selection like this.
-
-
 
 ```js
     /**
@@ -30,8 +21,6 @@ Or you could use the selection like this.
     */
     alert(app.selection[0].constructor.name)
 ```
-
-
 
 ```js
     /*

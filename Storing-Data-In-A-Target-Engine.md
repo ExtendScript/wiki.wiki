@@ -1,6 +1,20 @@
-###storing data in a target engine  
+### storing data in a target engine  
 
 For exchanging values between scripts you can make use of a `targetengine`, in which, while the program is active, data can be stored. This advanced solution can have many stumbling stones.  
+
+```js
+// create a new engine
+#targetengine "session"
+```
+
+This will keep the engine alive as long as the program is running.  
+
+```js
+// store a value
+myVar = 42;
+```
+
+Now you can access this value from another script as long as the engine is alive.  
 
 Script one  
 

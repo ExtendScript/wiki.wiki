@@ -2,7 +2,6 @@ Extendscript has its own way of creating xml objects. It looks a bit wired and b
 
 Here an short example.  
 
-
 ```js
 var root = new XML('<root/>');
 var child = new XML('<achild/>');
@@ -18,8 +17,8 @@ The console result is:
 
 ```xml
 <root>
-  <achild number="12">
-    <something name="12"/>
-  </achild>
+	<achild number="12">
+		<something name="12"/>
+	</achild>
 </root>
 ```

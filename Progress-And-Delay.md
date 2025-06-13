@@ -1,4 +1,19 @@
-This is a simple script that demonstrates how to use progress bars and have some delay with that. Originally assembled for this [stackoverflow](http://stackoverflow.com/questions/17175341/javascript-extendscript-scriptui-temporary-window-message/17184725#17184725).  
+This is a simple script that demonstrates how to use progress bars and have some delay with that. Originally assembled for this [stackoverflow](http://stackoverflow.com/questions/17175341/javascript-extendscript-scriptui-temporary-window-message/17184725#17184725).
+
+```js
+var w = new Window('palette', 'Progress Demo');
+var pbar = w.add('progressbar', undefined, 0, 100);
+pbar.preferredSize = [300, 20];
+var btn = w.add('button', undefined, 'Start');
+btn.onClick = function() {
+	for (var i = 0; i <= 100; i++) {
+		pbar.value = i;
+		$.sleep(20);
+	}
+	alert('Done!');
+};
+w.show();
+```
 
 ```js
 // @target indesign

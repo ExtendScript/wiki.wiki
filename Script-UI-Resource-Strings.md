@@ -10,8 +10,8 @@ These examples work fine when executed from ESTK. If you want to run them in oth
 
 ## Global
 These properties can be set for any object. A list or a group or a button. 
-##Properties
-####<div id="active">active</div> <div id="bounds">bounds</div> <div id="enabled">enabled</div> <div id="helpTip">helpTip</div> <div id="text">text</div>
+## Properties
+#### <div id="active">active</div> <div id="bounds">bounds</div> <div id="enabled">enabled</div> <div id="helpTip">helpTip</div> <div id="text">text</div>
 These properties are quite easy and can be set in the common way:
 `active` is a `Boolean`  
 `bounds` accepts an `Array` with 4 values (see below)  
@@ -428,7 +428,7 @@ w.show();
     alert("still working. nifty ain't it?");    
     }
     w.show();
-```
+
 
 
     var numOButtons = 10;
@@ -445,6 +445,7 @@ w.show();
     alert("still working. nifty ain't it?");    
         }
     w.show();
+```
 
 
 ```js

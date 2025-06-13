@@ -1,4 +1,3 @@
-```js
 #includepath "~/Documents/;%USERPROFILE%Documents";
 #include "basiljs/bundle/basil.js";
 // this sketch shows:
@@ -12,12 +11,19 @@
  * @param  {String} hexstr Hex string without #
  * @return {Array}        Array containing 3 values [RED, GREEN, BLUE]
  */
-function rgbtohex(hexstr) {
-  return [
-  (parseInt(hexstr, 16) >> 16) & 0xff,
-  (parseInt(hexstr, 16) >> 8) & 0xff,
-    parseInt(hexstr, 16) & 0xff
-  ];
+function hexToRgb(hex) {
+	hex = hex.replace(/^#/, '');
+	if (hex.length === 3) {
+		hex = hex.split('').map(function (h) {
+			return h + h;
+		}).join('');
+	}
+	var num = parseInt(hex, 16);
+	return [
+		(num >> 16) & 255,
+		(num >> 8) & 255,
+		num & 255
+	];
 }
 
 /**
@@ -49,7 +55,7 @@ function draw() {
   // data transformation
   for (var i = 0; i < obj.colors.length; i++) {
     var oneColor = obj.colors[i].hex; // isolate
-    var rgb = rgbtohex(oneColor.slice(1));// hex to rgb
+    var rgb = hexToRgb(oneColor.slice(1));// hex to rgb
     obj.colors[i].rgb = rgb;// add to object
     obj.colors[i].rgbsum = combine(rgb);// calc a sum (brightest to darkest)
   }
@@ -79,4 +85,3 @@ function draw() {
   }
 }// done
 b.go(); // run it
-```

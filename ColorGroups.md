@@ -1,19 +1,18 @@
-This snippet shows how to remove empty `colorGroups`.
+This snippet shows how to remove empty Swatch Groups, as they are noted in Illustrator CC documentation:
 
 ```js
 var doc = app.activeDocument; // get the doc
-var grp1 = doc.colorGroups.add('empty group'); // add a new group
-var grp2 = doc.colorGroups.add('not empty group'); // add another
-var col = doc.colors.add(); // create a color
-grp2.colorGroupSwatches.add(col); // move the color to a group
 
 // loop all groups and remove the empty ones
-for (var i = doc.colorGroups.length - 1; i >= 0; i--) {
-  if (doc.colorGroups[i].colorGroupSwatches.length === 0) {
-    $.writeln('group "' + doc.colorGroups[i].name + '" is empty. removing it!');
-    doc.colorGroups[i].remove();
-  } else {
-    $.writeln('this group is not empty');
-  }
+for (var i = doc.swatchGroups.length - 1; i >= 0; i--) {
+	//    alert(doc.swatchGroups[i].getAllSwatches())
+	if (doc.swatchGroups[i].getAllSwatches() == "") {
+		//$.writeln('group "' + doc.swatchGroups[i].name + '" is empty. removing it!'); //Enable this line for testing only
+		doc.swatchGroups[i].remove();
+	} else {
+		//$.writeln(doc.swatchGroups[i].name + ' group is not empty'); //Enable this line for testing only
+	}
 }
 ```
+
+Script modified from: https://github.com/ExtendScript/wiki/wiki/ColorGroups
