@@ -14,7 +14,7 @@ Take also a look into the [XMLElement Object](http://yearbookmachine.github.io/e
       file.open("W");
       file.write(xml);
       file.close();
-    
+
       // get the current doc
       var doc = app.activeDocument;
       // import the xml

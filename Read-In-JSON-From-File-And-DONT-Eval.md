@@ -1,11 +1,11 @@
 <!-- Read-In-JSON-From-File-And-DONT-Eval.md -->
-Eval is Evil. Improper use of eval opens up your code for injection attacks. [http://stackoverflow.com/a/86580](http://stackoverflow.com/a/86580)  
+
+Eval is Evil. Improper use of eval opens up your code for injection attacks. [http://stackoverflow.com/a/86580](http://stackoverflow.com/a/86580)
 
 As the title says. There is a better way to import json from file.
 got to [https://raw.githubusercontent.com/douglascrockford/JSON-js/master/json2.js](https://raw.githubusercontent.com/douglascrockford/JSON-js/master/json2.js) and download the file to your hard drive next to your executing script. Also create a file called "JSONString.json" at the same location. The content can be something like this.
 
-    {"arr":[0,0,0,0],"str":"something"}   
-
+    {"arr":[0,0,0,0],"str":"something"}
 
 ```js
     #include "json2.js" // jshint ignore:line

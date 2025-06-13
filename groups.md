@@ -1,19 +1,20 @@
-## Create Groups  
+## Create Groups
 
 This shows how to add a group.
 
 ```js
 var doc = app.activeDocument;
 var page = doc.pages[0];
-var tf1 = page.textFrames.add({geometricBounds:[0,0,100,100]});
+var tf1 = page.textFrames.add({ geometricBounds: [0, 0, 100, 100] });
 tf1.contents = "Hello";
-var tf2 = page.textFrames.add({geometricBounds:[0,100,100,200]});
+var tf2 = page.textFrames.add({ geometricBounds: [0, 100, 100, 200] });
 tf2.contents = "World";
 var group = page.groups.add([tf1, tf2]);
 ```
 
 ## Find Groups
-Here you can see how to find groups in a document.  
+
+Here you can see how to find groups in a document.
 
 ```js
 var doc = app.activeDocument;

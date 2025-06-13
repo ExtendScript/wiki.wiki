@@ -1,44 +1,38 @@
 ###includes  
 ![](images/graphicline.png)
 To include files you need to save these to scripts with the mentioned names at the same location or it wont work.  
-__The first file called includeme.jsx__  
-
-
+**The first file called includeme.jsx**
 
 ```js
-    // includeme.jsx
-    /**
-     *  This file does not get executed
-     *  it only works together with
-     *  includehere.jsx and has to be next to it
-     */
-    
-    // store data in this file to keep your code tidy
-    // call data from the other file
-    var data = {
-            "pw":100,
-            "ph":100,
-            "anchors":[
-                [  0,50],
-                [ 10,60],
-                [ 20,40],
-                [ 30,60],
-                [ 40,40],
-                [ 50,60],
-                [ 60,40],
-                [ 70,60],
-                [ 80,40],
-                [ 90,60],
-                [100,50]
-            ]
-        };
+// includeme.jsx
+/**
+ *  This file does not get executed
+ *  it only works together with
+ *  includehere.jsx and has to be next to it
+ */
+
+// store data in this file to keep your code tidy
+// call data from the other file
+var data = {
+	pw: 100,
+	ph: 100,
+	anchors: [
+		[0, 50],
+		[10, 60],
+		[20, 40],
+		[30, 60],
+		[40, 40],
+		[50, 60],
+		[60, 40],
+		[70, 60],
+		[80, 40],
+		[90, 60],
+		[100, 50],
+	],
+};
 ```
 
-
-
-__Now the second file called includehere.jsx__  
-
-
+**Now the second file called includehere.jsx**
 
 ```js
     /**
@@ -48,14 +42,15 @@ __Now the second file called includehere.jsx__
      *  This file
      */
     #include "includeme.jsx"
-    
+
     // the variable data is in the included file
     alert ("This is the included data:\n" + data.toSource());
 ```
 
 Extendscript allows to use the `// @` instead of `#` for including files. Which is better if you use linters and other build tools.
 
-Instead of 
+Instead of
+
 ```js
 #include "./relative/path/to/file.jsx"
 #include "/absolute/path/to/file.jsx"
@@ -70,14 +65,13 @@ It would be
 
 ---
 
-__The same thing, only with $.evalFile:__
+**The same thing, only with $.evalFile:**
 
 ```js
-    //$.fileName full path to the script file that is currently executed
-    var scriptPath = (new File($.fileName)).path
-    $.evalFile(scriptPath + '/includeme.jsx');
-    
-    // the variable data is in the included file
-    alert ("This is the included data:\n" + data.toSource());
+//$.fileName full path to the script file that is currently executed
+var scriptPath = new File($.fileName).path;
+$.evalFile(scriptPath + "/includeme.jsx");
+
+// the variable data is in the included file
+alert("This is the included data:\n" + data.toSource());
 ```
-  

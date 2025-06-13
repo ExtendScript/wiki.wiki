@@ -1,6 +1,6 @@
-This script creates a new artboards next to the default one.  
+This script creates a new artboards next to the default one.
 
-The `app.documents[0].add()` method takes an `artboardRect` as argument. It is a bounding box from the upper left corner to the lower right. It might be useful to change the coordinate system (`document.rulerOrigin`) of Illustrator before creating the artboard.  
+The `app.documents[0].add()` method takes an `artboardRect` as argument. It is a bounding box from the upper left corner to the lower right. It might be useful to change the coordinate system (`document.rulerOrigin`) of Illustrator before creating the artboard.
 
 ```js
 /* global app, $ */
@@ -8,9 +8,9 @@ function addArtboard() {
 	var doc = app.documents.add(); // create a doc with defaults
 	var firstArtBoard = doc.artboards[0]; // get the default artboard
 	// inspect its properties
-	for(var prop in firstArtBoard) {
+	for (var prop in firstArtBoard) {
 		// exclude prototypes
-		if(firstArtBoard.hasOwnProperty(prop)) {
+		if (firstArtBoard.hasOwnProperty(prop)) {
 			$.writeln(prop);
 		}
 	}
@@ -28,4 +28,3 @@ function addArtboard() {
 
 addArtboard();
 ```
-

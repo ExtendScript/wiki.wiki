@@ -1,6 +1,6 @@
-Extendscript has its own way of creating xml objects. It looks a bit wired and breaks every linter, but it works. Take a look into the JavaScript Tools Guide.pdf. You can find it in the ExtendScript Toolkit under "Help>JavaScript Tools Guide"  
+Extendscript has its own way of creating xml objects. It looks a bit wired and breaks every linter, but it works. Take a look into the JavaScript Tools Guide.pdf. You can find it in the ExtendScript Toolkit under "Help>JavaScript Tools Guide"
 
-Here an short example.  
+Here an short example.
 
 ```js
 var root = new XML('<root/>');
@@ -13,7 +13,7 @@ root.appendChild (child);
 $.writeln(root.toXMLString());
 ```
 
-The console result is:  
+The console result is:
 
 ```xml
 <root>
